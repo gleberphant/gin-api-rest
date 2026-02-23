@@ -1,0 +1,19 @@
+meta {
+  name: createAluno
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/alunos
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "Nome": "Janayna",
+    "CPF": "123456789",
+    "RG": "654321"
+  },
+}

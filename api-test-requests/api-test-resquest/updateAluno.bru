@@ -1,0 +1,19 @@
+meta {
+  name: updateAluno
+  type: http
+  seq: 7
+}
+
+patch {
+  url: http://localhost:8080/alunos/5
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "Nome": "Laura",
+    "CPF": "123456789",
+    "RG": "654321"
+  },
+}
